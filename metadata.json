@@ -1,0 +1,6 @@
+{
+  "name": "Muhammad Shaffan Masud — AI Automation & VERTEXA Portfolio",
+  "description": "Portfolio of Muhammad Shaffan Masud, AI Automation Developer at Toyota Faisalabad Motors & Creator of VERTEXA Multi-Agent OS with an interactive Virtual Linux PC live demo.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
