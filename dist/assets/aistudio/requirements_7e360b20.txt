@@ -1,7 +1,0 @@
-# VERTEXA Bridge Dependencies
-websockets>=12.0
-pyautogui>=0.9.54
-psutil>=5.9.8
-Pillow>=10.2.0
-pywin32>=306; sys_platform == 'win32'
-requests>=2.31.0

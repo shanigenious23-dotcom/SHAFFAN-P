@@ -1,6 +1,0 @@
-{
-  "name": "VERTEXA – Digital Workforce Orchestrator",
-  "description": "JARVIS-style voice-first AI assistant and digital workforce orchestrator with live neural audio, PC bridge control, autonomous multi-agent task execution, and Urdu bilingual speech.",
-  "requestFramePermissions": ["microphone"],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
